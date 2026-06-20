@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🦈 大白鲨 · 股票研究报告</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0a0a0f;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+      border-bottom: 1px solid #30363d;
+      padding: 24px 0;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #58a6ff;
+    }
+    header p {
+      color: #8b949e;
+      margin-top: 6px;
+      font-size: 0.95rem;
+    }
+    /* Container */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+    /* Report card */
+    .report-card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s;
+    }
+    .report-card:hover {
+      border-color: #58a6ff;
+    }
+    .report-card .meta {
+      font-size: 0.85rem;
+      color: #8b949e;
+      margin-bottom: 6px;
+    }
+    .report-card h2 {
+      font-size: 1.2rem;
+      color: #c9d1d9;
+      margin-bottom: 8px;
+    }
+    .report-card h2 a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+    .report-card h2 a:hover {
+      text-decoration: underline;
+    }
+    .report-card .summary {
+      color: #8b949e;
+      font-size: 0.92rem;
+    }
+    .tag {
+      display: inline-block;
+      background: #1f6feb33;
+      color: #58a6ff;
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 99px;
+      margin-right: 4px;
+    }
+    /* Empty state */
+    .empty {
+      text-align: center;
+      padding: 80px 24px;
+      color: #484f58;
+    }
+    .empty .icon { font-size: 3rem; margin-bottom: 12px; }
+    .empty h2 { font-size: 1.3rem; margin-bottom: 8px; color: #8b949e; }
+    .empty p { font-size: 0.9rem; }
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 32px 16px;
+      color: #484f58;
+      font-size: 0.82rem;
+      border-top: 1px solid #21262d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🦈 大白鲨 · 股票研究报告</h1>
+    <p>深度研究 · 独立观点 · 持续更新</p>
+  </header>
+  <div class="container" id="reports">
+    <div class="empty">
+      <div class="icon">📊</div>
+      <h2>还没有研究报告</h2>
+      <p>新的研究报告将会在这里展示，敬请期待 🚀</p>
+    </div>
+  </div>
+  <footer>
+    <p>© 2026 大白鲨 · 股票研究站 &nbsp;|&nbsp; 数据仅供参考，不构成投资建议</p>
+  </footer>
+</body>
+</html>
